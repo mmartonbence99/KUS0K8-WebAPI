@@ -13,3 +13,7 @@ Content-Type: application/json
 GET {{TodoApi_HostAddress}}/api/todoitems/1
 
 ###
+
+GET {{TodoApi_HostAddress}}/api/todoitems
+
+###
